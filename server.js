@@ -17,4 +17,7 @@ app.get('/', authenticateToken,(req, res) => {
 authController = require("./controllers/authController");
 app.use('/auth', authController);
 
+userController = require("./controllers/userController");
+app.use('/user',userController);
+
 app.listen(3000)
